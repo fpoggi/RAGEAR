@@ -1,0 +1,416 @@
+ID,SETTORE,AUTORE,PROFILO,DOMANDA,CATEGORY_QUERY,
+0,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di altro CdS (es. altro indirizzo di ingengeria),"Cerco un corso che mi permetta di conoscere argomenti di base dell'informatica e della programmazione, in modo da avere gli strumenti per approfondire in autonomia. Mi interassano ad esempio le logiche e le codifiche di base, i concetti di base della programmazione, le basi di dati e i sistemi informativi.",original,
+1,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Neo studente di informatica che viene da percorso superiore tecnico/professionale ,"Mi interessano gli aspetti di basso livello dell'informatica, quindi vorrei acquisire competenze di elettronica e degli elementi principali dei dispositivi elettronici, in particolare utilizzabili in ambito industriale. Mi hanno molto appassionato gli aspetti legati a transistor e alla progettazione dei circuiti. Vorrei inoltre avere le competenza per sviluppare applicazioni in questo contesto, e quindi approfondire i linguaggi e le tecnologie di programmazione di basso livello.",original,
+2,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di informatica,"Mi appassiona la programmazione e vorrei approfondire la disciplina dell'ingegneria del software. Mi interessano ad esempio aspetti legati alle metodologie di sviluppo, di organizzazione e di pianificazione. Inoltre ho solo competenza di base riguardo al testing, e vorrei approfondire questo aspetto. ",original,
+3,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Neo studente di informatica,"Mi interessa tutto quello che riguarda le reti di calcolatori e la programmazione in questo ambito. Anche degli algoritmi che sono utili in questi ambiti, come ad esempio quelli su grafi. Inoltre mi appassionano Internet ed il Web, ma poche competenze specifiche in questo abito e vorrei approfondire.",original,
+4,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Neo studente di informatica,"Sto cercando un corso per approfondire il tema dell'organizzazione dell'informazione, sia da un punto di vista dei modelli che ne sono alla base, che delle tecnologie e dei linguaggi specifici. Ad esempio vorrei conoscere approfonditamente i diversi tipi di database e i grafi di conoscenza.",original,
+5,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Neo studente di informatica che viene da percorso superiore tecnico/professionale ,"Sono un appassionato di software libero ed in particolare dei sistemi unix/linux. Mi appassiona la programmazione di sistema, ma ho varie lacune di concetti di base che vorrei colmare. Inoltre mi appassionano gli aspetti di programmazione di basso livello e di progettazione di circuiti: ho alcune nozioni di base, ma vorrei approfondire gli aspetti di elettronica per riuscire a lavorare in questo ambito.",original,
+6,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Architettura calcolatori e sistemi digitali,"Voglio un corso che approfondisca CPU pipeline, architetture RISC vs CISC, cache, memoria virtuale, bus e parallelismo. Sono interessato anche a progettare sistemi digitali con logiche combinatorie/sequenziali, FPGA e linguaggi HDL (VHDL/Verilog). Cerco un corso con forte taglio hardware, laboratori di simulazione e progettazione architetturale.",original,
+7,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Elettronica ed Elaborazione dei Segnali,"Cerco un corso che spieghi semiconduttori, transistor, amplificatori e circuiti analogici/digitali. Voglio approfondire anche tecniche di misura elettronica, oscilloscopi, filtraggi, conversioni ADC/DAC e segnali reali. Mi interessa lavorare su prototipi hardware, usare strumenti di laboratorio e comprendere l’elettronica alla base dei sistemi embedded.",original,
+8,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Telecom - appassionato di Comunicazioni Elettriche,"Voglio un corso che tratti modulazione digitale, segnali e rumore, teoria dell’informazione, codifica di sorgente/canale e trasmissione su canali reali (fibra, radio, wireless). Mi interessa analizzare spettro, SNR, tecniche OFDM e le basi delle reti cellulari. Cerco molta matematica, laboratorio di simulazione (MATLAB/Python) e casi reali.",original,
+9,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Reti di calcolatori,"Cerco un corso che unisca teoria e pratica su livelli ISO/OSI, routing avanzato, switching, protocolli WAN, VPN, QoS e sicurezza nelle reti. Voglio lavorare con router fisici o simulatori come GNS3/Packet Tracer. Sono interessato a reti moderne: SDN, cloud networking, traffic engineering e configurazione hands-on.",original,
+10,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Sistemi operativi,"Cerco un corso che approfondisca gestione dei processi, threading, sincronizzazione, comunicazione interprocesso, file system, memoria virtuale e device driver. Voglio attività pratiche: modificare il kernel, scrivere moduli, analizzare scheduler, osservare system call e monitorare prestazioni. Sono attratto da Unix/Linux e dalla programmazione di sistema in C.",original,
+11,,VS,"Neostudente d'informatica, con background non tecnico o matematico (ad es. liceo classico o linguistico)","Voglio creare delle basi matematiche per i futuri esami di matematica ed informatica, come ad esempio il calcolo matriciale e vettoriale e lo studio di funzioni. Capire le operazioni tra questi elementi, l’ andamento delle funzioni, il calcolo differenziale ed integrale.",original,
+12,,VS,Studente di informatica all'ultimo anno,"Sono interessato alla network analysis, a capire come rappresentare le relazioni tra individui ed entità attraverso un grafo, capire quali sono i nodi più importanti e come individuarli.",original,
+13,,VS,Neostudente con minime basi di matematica,Sono interessata ai numeri complessi e alle loro possibili trasformate e come vengono utilizzati all’interno della serie di fourier,original,
+14,,VS,Neostudente con background non tecnico,"Sono interessata allo studio di elettricità e magnetismo e di componenti di elettronica come condensatori e resistenze, in particolare al loro utilizzo nei circuiti, per formare una conoscenza di base in questi argomenti",original,
+15,,VS,Neostudente al secondo anno,"Sono interessata ad approfondire lo studio dei circuiti elettrici con componenti come e i transistor e come eseguire delle misure su di essi e l’utilizzo di oscilloscopi, voltometri o multimetri.",original,
+16,,VS,Neostudente proveniente da background non tecnico,"Sono interessata a creare una conoscenza di base sul calcolo di probabilità, capire la correlazione tra variabili e il calcolo combinatorio. ",original,
+17,,VS,Studente al secondo o terzo anno,"Voglio acquisire una conoscenza più approfondita sull’analisi statistica, come lo studio di funzioni a più dimensioni, processi aleatori e catene di markov",original,
+18,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di informatica,"Vorrei approfondire gli aspetti di sicurezza informatica e cybersecurity, dai fondamenti teorici alle pratiche per proteggere sistemi, reti e dati da attacchi digitali, accessi non autorizzati e altri danni.",original,
+19,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di informatica,"Vorrei specializzarmi nell'ambito del cloud computing, e quindi ottenere competenze in tre ambiti principali: reti, sicurezza informatica e virtualizzazione; competenze strategiche e gestionali, come la capacità di integrare il cloud nei processi aziendali, gestire progetti e ottimizzare costi; infine, competenze di sviluppo software specifiche per creare applicazioni native per il cloud.",original,
+20,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di informatica,"Sto cercando un corso avanzato di ingegneria del software: mi interessano gli stili architetturali fondamentali, le metodologie di sviluppo, gli strumenti di supporto allo sviluppo software, ecc. Inolter sono molto interessato a tutto quello che riguarda il testing.",original,
+21,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di informatica,"Sono un appassionato di intelligenza artificiale. Vorrei acquisire le basi di questa disciplina dal punto di vista matematico, logico e analitico, e conoscere le principali tecniche - per esempio i metodi di classificazione, regressione e clustering. ",original,
+22,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di informatica,"Mi interessa il tema dei Big Data: dagli strumenti cloud per gestirli (es. Hadoop e MapReduce, microservizi), alle piattaforme (es. Apache Spark e Storm) e le librerie (es. Pandas), ecc.",original,
+23,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di informatica,"Mi interessa approfondire i temi dell'infoview e del visual analytics, in particolare applicato alla data science e ai big data.",original,
+24,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",FP,Studente di informatica,"Sono appassionato di Data Analytics e Visualization. Voglio approfondire le tecniche e le librerie per gestire, manipolare e preparare i dati. Voglio anche strumenti per creare visualizzazioni personalizzate e sofisticate. Infine mi interessano le tecniche di intelligenza artificiale fondamentali in questo ambito e per questi scopi. ",original,
+25,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi interessano le architetture e le piattaforme per la gestione di Big Data, come ad esempio le infrastrutture software e hardware necessarie per supportare sistemi Big Data ad alta scalabilità. Voglio conoscere le principali piattaforme distribuite per l’elaborazione (es. cluster computing), la gestione del ciclo di vita dei dati e l’ottimizzazione di performance e affidabilità.",original,
+26,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Sono appassionato di Data Analytics e Visualizzazione per l’estrazione di conoscenza. Vorrei focalizzarmi sui processi di analisi dei dati complessi, dall’acquisizione di significato tramite tecniche statistiche e algoritmi, fino alla rappresentazione visiva per facilitare decisioni basate sui dati.",original,
+27,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Cerco un corso su Sicurezza, Privacy e Regolazione dei Dati. Mi interessa la protezione dei dati in ecosistemi altamente distribuiti, incluse le implicazioni giuridiche e tecniche delle normative applicabili ai Big Data.",original,
+28,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Sto cercando un corso su modelli e strumenti di elaborazione distribuita: voglio analizzare i paradigmi di programmazione per sistemi paralleli e distribuiti, fondamentali per la gestione dei Big Data.",original,
+29,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Intendo approfondire le tematiche dell'acquisizione, della qualità e della governance del dato, e conoscere i processi necessari per garantire che la raccolta e la gestione del dato soddisfino i requisiti di qualità, affidabilità e conformità normativa.",original,
+30,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Voglio approfondire gli ecosistemi Big Data e le loro piattaforme. Mi interessa capire come funzionano le infrastrutture distribuite per la gestione di grandi quantità di dati: come si progetta un sistema scalabile, quali piattaforme cloud si utilizzano e come si costruiscono pipeline di elaborazione efficienti.",original,
+31,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi interessa imparare come estrarre e rappresentare conoscenza dai dati. Vorrei acquisire competenze di Data Analytics, imparando metodi per analizzare grandi volumi di dati e tecniche di visualizzazione che permettono di comunicare risultati in modo chiaro e utile per le decisioni.",original,
+32,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Voglio migliorare nella programmazione e automazione di sistemi distribuiti. Mi interessa sviluppare software per ambienti cloud e ad alte prestazioni, imparare a orchestrare risorse, automatizzare il deployment e scrivere codice ottimizzato per elaborazioni su larga scala.",original,
+33,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi interessa comprendere la sicurezza e la normativa che regolano i Big Data. Voglio sapere come proteggere i dati durante tutto il loro ciclo di vita e quali normative bisogna rispettare in termini di privacy, proprietà dei dati e corretta gestione delle informazioni",original,
+34,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Voglio approfondire le pratiche di qualità e governance del dato. Mi interessa capire come garantire che i dati siano affidabili, tracciabili e correttamente gestiti, così da poterli utilizzare in modo responsabile sia per l’analisi che in contesti professionali complessi.",original,
+35,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente indeciso al primo anno,"Vorrei capire meglio quale corso potrebbe aiutarmi a orientarmi nel mondo dell’informatica. Mi incuriosiscono tante cose, dalla programmazione ai dati, ma non ho ancora capito quale area faccia davvero per me.",Vaghe,
+36,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente con interessi generici verso la tecnologia,"Cerco un corso che mi dia una panoramica utile sulle tecnologie informatiche moderne. Non ho un obiettivo preciso, ma vorrei iniziare da qualcosa che mi permetta di capire quali competenze sono più importanti.",Vaghe,
+37,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente che vuole scegliere un indirizzo,"Mi piacerebbe seguire un corso che mi aiuti a decidere se sono più portato per la programmazione, per i sistemi, per le reti o per l’analisi dei dati. Vorrei qualcosa che mi chiarisca le basi e le differenze tra questi ambiti.",Vaghe,
+38,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente senza esperienza tecnica forte,"Non ho ancora competenze solide in informatica, ma vorrei iniziare a costruire una base utile per proseguire gli studi. Cerco un corso accessibile che mi introduca concetti fondamentali e strumenti pratici.",Vaghe,
+39,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato ma confuso sugli sbocchi,"Vorrei capire quali corsi possono essere più utili se in futuro voglio lavorare con software, dati o infrastrutture digitali. Al momento ho idee abbastanza confuse e mi serve un percorso che mi aiuti a orientarmi.",Vaghe,
+40,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato allo sviluppo software,"Cerco un corso che approfondisca la progettazione e lo sviluppo di software mantenibile. Mi interessano programmazione a oggetti, architetture software, testing, gestione dei requisiti e metodi di sviluppo collaborativo.",Vaghe,
+41,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a sistemi e reti,"Vorrei un corso che mi permetta di capire come funzionano reti, protocolli, server e servizi distribuiti. Mi interessano anche sicurezza, configurazione di infrastrutture e gestione pratica di sistemi connessi.",Vaghe,
+42,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente orientato ai dati,"Sono interessato a corsi che riguardano raccolta, gestione e analisi dei dati. Vorrei imparare come organizzare grandi quantità di informazioni, usare database, estrarre conoscenza e rappresentare risultati in modo chiaro.",Vaghe,
+43,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato all’hardware e ai sistemi digitali,"Cerco un corso che spieghi il funzionamento dei calcolatori a basso livello: architettura della CPU, memoria, bus, circuiti digitali, logica combinatoria e sequenziale, e collegamento tra hardware e software.",with_keywords,
+44,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a intelligenza artificiale e modelli matematici,"Vorrei seguire un corso utile per avvicinarmi all’intelligenza artificiale e all’analisi automatica dei dati. Mi interessano algoritmi, modelli di classificazione, basi matematiche, statistica e tecniche per prendere decisioni dai dati.",with_keywords,
+45,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a sistemi autonomi e affidabilità,"Vorrei capire come progettare un sistema che continui a funzionare anche quando alcune componenti falliscono: gestione degli errori, ridondanza, sincronizzazione, recupero dello stato e controllo del comportamento nel tempo. Non cerco solo teoria, ma strumenti per ragionare su sistemi complessi e affidabili.",with_keywords,
+46,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a dati sporchi e decisioni operative,"Mi interessa imparare a trasformare informazioni incomplete, disordinate o provenienti da fonti diverse in qualcosa di utile per prendere decisioni. Vorrei capire come rappresentare i dati, controllarne la qualità, integrarli e poi analizzarli senza limitarmi a usare strumenti già pronti.",with_keywords,
+47,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a prestazioni e colli di bottiglia,"Cerco un corso che mi aiuti a capire perché un programma o un servizio diventa lento: memoria, accesso ai dati, concorrenza, comunicazione tra componenti e limiti dell’hardware. Vorrei imparare a individuare il collo di bottiglia giusto invece di ottimizzare a caso.",with_keywords,
+48,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a infrastrutture invisibili,"Vorrei studiare quello che succede dietro le quinte quando uso un’applicazione online: come i dati viaggiano, come vengono instradati, dove vengono conservati, come si evitano interruzioni e come si protegge l’accesso. Mi interessa il funzionamento complessivo più che un singolo linguaggio.",with_keywords,
+49,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente orientato a modellazione e astrazione,"Mi piacerebbe seguire un corso che insegni a passare da un problema reale a un modello formale: individuare entità, relazioni, vincoli, stati possibili e regole di evoluzione. Vorrei applicare questo modo di ragionare sia a software sia a organizzazione dei dati.",with_keywords,
+50,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a segnali e fenomeni osservabili,"Vorrei capire come misurare fenomeni fisici o digitali, trasformarli in numeri, interpretarli e ridurre rumore ed errori. Mi interessano campionamento, frequenze, precisione degli strumenti e passaggio da un segnale reale a una rappresentazione elaborabile.",with_keywords,
+51,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a software in contesti regolati,"Cerco un corso utile per progettare sistemi digitali in cui non basta che il software funzioni: bisogna anche documentare scelte, rispettare vincoli, proteggere informazioni, gestire responsabilità e rendere il sistema comprensibile a persone non tecniche.",with_keywords,
+52,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a risorse limitate,"Mi interessa sviluppare soluzioni che funzionino con poca memoria, poca energia o capacità di calcolo limitata. Vorrei capire il rapporto tra rappresentazione dei dati, istruzioni eseguite, circuiti, sistema operativo e scelte di programmazione efficienti.",with_keywords,
+53,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a previsione e incertezza,"Vorrei imparare a ragionare quando i dati non danno risposte certe: stimare probabilità, confrontare ipotesi, riconoscere correlazioni fuorvianti e costruire modelli che aiutino a prevedere il comportamento futuro di un sistema.",with_keywords,
+54,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente interessato a sistemi distribuiti e coordinamento,"Cerco un corso che mi aiuti a capire come molte componenti separate possano collaborare senza avere una visione unica e immediata dello stato globale. Mi interessano comunicazione, consistenza, coordinamento, sincronizzazione e gestione dei conflitti tra nodi o processi.",with_keywords,
+55,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di altro CdS (es. altro indirizzo di ingengeria),"Vorrei iniziare a capire come funzionano i computer e come si costruiscono piccoli programmi. Ho qualche curiosità per il mondo digitale, ma non so ancora distinguere bene tra teoria, strumenti pratici e applicazioni.",riealaborate,
+56,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Neo studente di informatica che viene da percorso superiore tecnico/professionale,"Mi incuriosisce il modo in cui il software riesce a far muovere o controllare oggetti fisici. Vorrei capire meglio cosa c'è tra un programma e un dispositivo, partendo da concetti semplici e senza dare per scontate basi tecniche forti.",riealaborate,
+57,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi piacerebbe imparare a costruire programmi più ordinati e affidabili. Non mi interessa solo scrivere codice, ma capire come si lavora su progetti più grandi, come si evitano errori e come si organizza il lavoro.",riealaborate,
+58,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Neo studente di informatica,"Vorrei capire come fanno i computer a comunicare tra loro e come funziona davvero Internet. Ho un interesse generale per il web e per i collegamenti tra sistemi, ma parto da conoscenze abbastanza superficiali.",riealaborate,
+59,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Neo studente di informatica,"Mi interessa capire come organizzare grandi quantità di informazioni in modo che siano facili da cercare, collegare e usare. Vorrei partire da esempi concreti, come archivi digitali o informazioni aziendali.",riealaborate,
+60,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Neo studente di informatica che viene da percorso superiore tecnico/professionale,"Mi piace l'idea di capire cosa succede sotto la superficie dei programmi, vicino alla macchina e ai dispositivi. Vorrei colmare alcune lacune di base e orientarmi verso corsi che spieghino il rapporto tra software, sistema e componenti fisiche.",riealaborate,
+61,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Architettura calcolatori e sistemi digitali,Sono curioso di sapere cosa c'è dentro un computer e perché alcune macchine sono più veloci o adatte a certi compiti. Vorrei un corso che mi aiuti a capire la struttura interna dei calcolatori senza partire subito da termini troppo specialistici.,riealaborate,
+62,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Elettronica ed Elaborazione dei Segnali,"Mi piacerebbe capire come funzionano i dispositivi elettronici che stanno alla base di computer, sensori e piccoli sistemi digitali. Vorrei anche imparare come si fanno misure e verifiche pratiche su segnali e componenti.",riealaborate,
+63,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Telecom - appassionato di Comunicazioni Elettriche,"Sono interessato a capire come viaggiano le informazioni a distanza: voce, dati, immagini o segnali. Vorrei un corso che mi introduca a questi meccanismi partendo dall'idea di trasmettere e ricevere informazioni in modo affidabile.",riealaborate,
+64,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Reti di calcolatori,"Vorrei capire come funziona una rete quando molti dispositivi devono scambiarsi dati. Mi interessano sia gli aspetti pratici sia quelli concettuali: collegamenti, percorsi, regole di comunicazione e protezione delle connessioni.",riealaborate,
+65,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Sistemi operativi,"Mi incuriosisce sapere cosa fa un computer mentre esegue tanti programmi insieme. Vorrei capire come vengono gestite le risorse, i file, la memoria e le attività in corso, soprattutto in ambienti simili a Linux.",riealaborate,
+66,,ChatGPT,"Neostudente d'informatica, con background non tecnico o matematico (ad es. liceo classico o linguistico)","Vorrei rafforzare le basi matematiche che mi serviranno negli studi tecnici. Mi interessano strumenti per ragionare su quantità, forme, variazioni e problemi che poi ritroverò nell'informatica e nell'ingegneria.",riealaborate,
+67,,ChatGPT,Studente di informatica all'ultimo anno,"Mi interessa capire come rappresentare relazioni tra persone, oggetti o informazioni e come riconoscere quali elementi sono più importanti in una rete di collegamenti. Vorrei partire da esempi intuitivi prima della teoria.",riealaborate,
+68,,ChatGPT,Neostudente con minime basi di matematica,"Mi piacerebbe approfondire alcuni strumenti matematici che permettono di descrivere fenomeni periodici, trasformazioni e grandezze non sempre facili da visualizzare. Cerco un corso che colleghi matematica e applicazioni tecniche.",riealaborate,
+69,,ChatGPT,Neostudente con background non tecnico,Vorrei capire meglio i fenomeni elettrici e magnetici che stanno dietro molti dispositivi tecnologici. Mi servirebbe un corso che parta dalle basi fisiche e mi aiuti a collegarle a esempi concreti.,riealaborate,
+70,,ChatGPT,Neostudente al secondo anno,Mi interessano i circuiti e il modo in cui si possono osservare o misurare grandezze elettriche. Vorrei imparare a interpretare strumenti e risultati sperimentali senza limitarmi alla teoria astratta.,riealaborate,
+71,,ChatGPT,Neostudente proveniente da background non tecnico,"Vorrei imparare a ragionare con dati incerti e a capire quanto è probabile che accada qualcosa. Mi interessano esempi pratici, conteggi, relazioni tra fenomeni e strumenti per interpretare informazioni numeriche.",riealaborate,
+72,,ChatGPT,Studente al secondo o terzo anno,Vorrei approfondire come si analizzano dati e fenomeni che cambiano nel tempo o che dipendono da più fattori. Cerco un corso che mi aiuti a costruire modelli e a interpretare risultati non deterministici.,riealaborate,
+73,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,Mi interessa capire come proteggere sistemi digitali e informazioni personali o aziendali. Vorrei partire dai rischi più comuni e arrivare a comprendere quali scelte tecniche rendono un sistema più sicuro.,riealaborate,
+74,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Vorrei capire come funzionano i servizi digitali che non stanno su un solo computer ma usano risorse distribuite. Mi interessano sia gli aspetti tecnici sia quelli organizzativi: costi, affidabilità, sicurezza e sviluppo di applicazioni.",riealaborate,
+75,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Cerco un corso che mi aiuti a progettare software complesso in modo ordinato. Vorrei capire come si passa da un'idea a un sistema funzionante, come si fanno scelte di struttura e come si controlla la qualità del risultato.",riealaborate,
+76,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Sono incuriosito dai sistemi che sembrano prendere decisioni o riconoscere schemi nei dati. Vorrei capire quali basi logiche, matematiche e informatiche servono per avvicinarmi a questo ambito.",riealaborate,
+77,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi interessa capire come si gestiscono quantità di dati molto grandi e diverse tra loro. Vorrei sapere quali problemi nascono quando i dati crescono molto e come si possono raccogliere, conservare e usare in modo utile.",riealaborate,
+78,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,Vorrei imparare a rendere comprensibili informazioni complesse attraverso rappresentazioni visive. Mi interessa capire come trasformare dati grezzi in qualcosa che aiuti davvero a osservare fenomeni e prendere decisioni.,riealaborate,
+79,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi piacerebbe lavorare con dati e rappresentazioni visive, ma anche capire quali metodi servono per prepararli e interpretarli. Cerco un corso che unisca analisi, strumenti pratici e ragionamento sui risultati.",riealaborate,
+80,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Vorrei capire quali infrastrutture servono quando un sistema deve gestire molti dati e molti utenti. Mi interessano le scelte tecniche che rendono un sistema scalabile, affidabile e capace di lavorare su grandi volumi di informazioni.",riealaborate,
+81,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,Sono interessato a estrarre significato da dati complessi e comunicarlo bene. Vorrei un corso che mi aiuti a passare dalla raccolta delle informazioni alla loro interpretazione e presentazione visiva.,riealaborate,
+82,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi interessa capire come proteggere i dati quando sono raccolti, spostati e usati da molti sistemi diversi. Vorrei anche comprendere quali responsabilità e regole entrano in gioco quando si trattano informazioni sensibili.",riealaborate,
+83,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Vorrei capire come più computer possano collaborare per risolvere problemi grandi o gestire molte attività insieme. Mi interessa il modo in cui il lavoro viene diviso, coordinato e ricomposto.",riealaborate,
+84,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi interessa capire come garantire che i dati siano corretti, affidabili e usabili nel tempo. Vorrei imparare quali processi aiutano a raccoglierli bene, controllarli e mantenerli coerenti con gli obiettivi di chi li usa.",riealaborate,
+85,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Vorrei capire come si costruiscono ambienti digitali capaci di gestire grandi quantità di informazioni in modo efficiente. Mi interessano le idee di base dietro sistemi distribuiti, piattaforme online e flussi di elaborazione.",riealaborate,
+86,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,Vorrei imparare a trasformare dati in conoscenza utile. Mi interessa capire come si analizzano grandi insiemi di informazioni e come si presentano i risultati in modo comprensibile a chi deve decidere.,riealaborate,
+87,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi interessa sviluppare software che lavori bene in ambienti grandi e distribuiti. Vorrei capire come automatizzare attività, coordinare risorse e scrivere programmi adatti a sistemi complessi.",riealaborate,
+88,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,Vorrei capire come usare e proteggere i dati in modo responsabile. Mi interessa sia l'aspetto tecnico della sicurezza sia quello delle regole e delle buone pratiche per trattare informazioni delicate.,riealaborate,
+89,"INFORMATICA:
+-ING-INF/05 Sistemi di elaborazione delle informazioni,
+-ING-INF/01 Elettronica
+-ING-INF/*",ChatGPT,Studente di informatica,"Mi interessa capire come mantenere alta la qualità dei dati in contesti professionali. Vorrei sapere come renderli tracciabili, affidabili e adatti all'analisi, evitando errori che possono portare a decisioni sbagliate.",riealaborate,
+90,,Mixed,,Vorrei capire cosa succede nella memoria quando un programma crea oggetti durante l’esecuzione.,transcript-only / fine-grained,"Evita nomi di corso; punta a contenuti di lezione su memoria dinamica, stack/heap, allocazione."
+91,,Mixed,,Mi interessa capire perché un programma può funzionare male quando usa riferimenti non più validi.,transcript-only / fine-grained,"Query transcript-level; target: puntatori, memoria, dangling references, errori a runtime."
+92,,Mixed,,Cerco spiegazioni su come scegliere una struttura interna efficiente per rappresentare insiemi che cambiano nel tempo.,transcript-only / fine-grained,"Target: insiemi dinamici, alberi, hash table; formulazione parafrasata."
+93,,Mixed,,Vorrei capire come si stabilisce se una soluzione ricorsiva è davvero conveniente.,transcript-only / fine-grained,"Target: ricorsione, complessità, programmazione dinamica; poco metadata-friendly."
+94,,Mixed,,Mi interessa capire come si trova il percorso migliore tra punti collegati da relazioni.,transcript-only / fine-grained,Target: grafi e cammini minimi; evita parole come Dijkstra/Bellman-Ford.
+95,,Mixed,,Vorrei capire come si evita che una ricerca in una struttura ad albero diventi troppo lenta.,transcript-only / fine-grained,"Target: alberi degenerati, bilanciamento; query fine-grained."
+96,,Mixed,,Cerco lezioni che spieghino perché due programmi che fanno la stessa cosa possono avere tempi molto diversi.,transcript-only / fine-grained,"Target: complessità, scelta strutture dati, efficienza algoritmica."
+97,,Mixed,,Vorrei capire come un processore passa da un’istruzione alla successiva.,transcript-only / fine-grained,"Target: fetch-decode-execute, registri, CPU; formulazione naturale."
+98,,Mixed,,Mi interessa sapere perché la memoria vicina al processore è più veloce ma più piccola.,transcript-only / fine-grained,Target: cache e gerarchie di memoria; evita keyword di titolo.
+99,,Mixed,,Vorrei capire come un circuito può ricordare uno stato precedente.,transcript-only / fine-grained,"Target: circuiti sequenziali, latch/flip-flop; transcript-oriented."
+100,,Mixed,,Mi interessa capire come si trasforma un segnale continuo in valori discreti senza perdere troppa informazione.,transcript-only / fine-grained,"Target: campionamento, quantizzazione, Nyquist; parafrasi."
+101,,Mixed,,Cerco contenuti che spieghino come misurare un segnale quando è presente rumore.,transcript-only / fine-grained,"Target: misure elettroniche, rumore, incertezza; query non metadata-friendly."
+102,,Mixed,,Vorrei capire come si approssima una funzione complicata usando espressioni più semplici.,transcript-only / fine-grained,"Target: Taylor, approssimazione, metodi numerici; formulazione intuitiva."
+103,,Mixed,,Mi interessa sapere come si calcola un’area quando non esiste una formula chiusa semplice.,transcript-only / fine-grained,"Target: integrazione numerica, trapezi, Simpson; query parafrasata."
+104,,Mixed,,"Vorrei capire come fa un computer a trasformare parole, immagini e suoni in qualcosa che può elaborare.",linguaggio naturale / studente,Query da studente non esperto; target: rappresentazione dell’informazione.
+105,,Mixed,,Mi interessa sapere cosa c’è dentro un computer e come le sue parti collaborano.,linguaggio naturale / studente,"Target: architettura, CPU, memoria, bus; formulazione non tecnica."
+106,,Mixed,,"Vorrei imparare a scrivere programmi più ordinati, facili da modificare e da correggere.",linguaggio naturale / studente,"Target: progettazione software, modularità, testing; evita keyword specifiche."
+107,,Mixed,,Mi interessa capire come si passa da un’idea a un’applicazione funzionante usata da altre persone.,linguaggio naturale / studente,"Target: ciclo di sviluppo, requisiti, versionamento, UI."
+108,,Mixed,,Vorrei capire come un sito o un’app decide quali contenuti mostrarmi prima.,linguaggio naturale / studente,"Target: raccomandazione, ML, dati; query quotidiana."
+109,,Mixed,,Mi interessa sapere come si gestiscono tante informazioni senza perdersi nei dettagli.,linguaggio naturale / studente,"Target: basi di dati, gestione informazione, modelli dati."
+110,,Mixed,,Vorrei capire come vengono prese decisioni automatiche a partire da dati raccolti in passato.,linguaggio naturale / studente,"Target: machine learning, modelli predittivi; linguaggio naturale."
+111,,Mixed,,"Mi interessa capire come si proteggono account, documenti e comunicazioni online.",linguaggio naturale / studente,"Target: sicurezza, crittografia, identità digitale; formulazione comune."
+112,,Mixed,,Vorrei capire perché alcuni servizi online continuano a funzionare anche quando li usano moltissime persone.,linguaggio naturale / studente,"Target: cloud, scalabilità, distribuzione; evita termini tecnici."
+113,,Mixed,,Mi interessa capire come si può innovare un processo aziendale usando strumenti digitali.,linguaggio naturale / studente,Target: digital innovation; query orientata a problema.
+114,,Mixed,,Vorrei capire come il diritto entra in gioco quando un’organizzazione usa grandi quantità di dati.,linguaggio naturale / studente,"Target: informatica giuridica, privacy, big data; parafrasi."
+115,,Mixed,,Mi interessa capire come si riconosce se una soluzione computazionale è possibile in tempi ragionevoli.,linguaggio naturale / studente,"Target: complessità, informatica teorica; non usa keyword di corso."
+116,,Mixed,,Mi sto diplomando e mi piacciono logica e problemi da risolvere: quali insegnamenti potrebbero farmi capire se informatica è adatta a me?,prospective student / orientamento,Scenario orientamento; mappa interessi scolastici a corsi universitari.
+117,,Mixed,,"Non ho mai programmato molto, ma vorrei capire se posso iniziare un percorso informatico senza essere già esperto.",prospective student / orientamento,Prospective student; target: corsi introduttivi e prerequisiti.
+118,,Mixed,,Mi piacciono videogiochi e applicazioni interattive: che tipo di competenze universitarie dovrei cercare?,prospective student / orientamento,"Orientamento; evita keyword tecniche, collega interessi a programmazione/grafica/software."
+119,,Mixed,,"Sono interessato alla protezione dei dati personali, ma non so se sia più un tema tecnico o giuridico.",prospective student / orientamento,Orientamento interdisciplinare: sicurezza + diritto/privacy.
+120,,Mixed,,"Mi piace matematica, ma non so se scegliere un percorso più teorico, sui dati o sull’intelligenza artificiale.",prospective student / orientamento,Profilo superiore; utile per confronto tra percorsi.
+121,,Mixed,,"Vorrei lavorare con dati e previsioni, ma non conosco ancora la differenza tra statistica, basi di dati e intelligenza artificiale.",prospective student / orientamento,Query comparativa per orientamento.
+122,,Mixed,,"Mi interessa capire come funzionano i servizi online che uso ogni giorno, dai social al cloud.",prospective student / orientamento,"Prospective; target: reti, cloud, sistemi distribuiti, dati."
+123,,Mixed,,"Vorrei scegliere un percorso che unisca tecnologia, organizzazione e innovazione nelle imprese.",prospective student / orientamento,Orientamento verso digital innovation e management tecnologico.
+124,,Mixed,,"Sono bravo in informatica a scuola, ma vorrei capire quali corsi universitari diventano più astratti e teorici.",prospective student / orientamento,"Target: informatica teorica, algoritmi, complessità."
+125,,Mixed,,"Mi incuriosisce l’intelligenza artificiale, ma vorrei sapere quali basi matematiche e informatiche incontrerò prima.",prospective student / orientamento,Orientamento progressivo verso AI.
+126,,Mixed,,Vorrei un percorso che mi permetta di capire sia come funzionano i computer sia come si costruiscono software complessi.,prospective student / orientamento,Mappa a architettura + programmazione + progettazione software.
+127,,Mixed,,"Sono indeciso tra lavorare sui dati, sulla sicurezza o sullo sviluppo di applicazioni: vorrei capire le differenze.",prospective student / orientamento,Query multi-interesse per orientamento.
+128,,Mixed,,"Mi piace capire come funzionano le tecnologie che uso tutti i giorni, ma non so ancora se scegliere informatica, ingegneria o un percorso più orientato alla gestione: quali temi dovrei esplorare?",prospective student / orientamento,Query esplorativa e non keyword-based; utile per orientamento tra percorsi tecnici e gestionali.
+129,,Mixed,,"Sono bravo a risolvere problemi logici, ma non ho molta esperienza pratica con il codice: quali insegnamenti potrebbero aiutarmi a capire se l'informatica fa per me?",prospective student / orientamento,Profilo liceale con buone basi logico-matematiche; testa raccomandazioni introduttive e progressive.
+130,,Mixed,,"Vorrei lavorare in futuro con dati e decisioni aziendali, ma non so distinguere tra analisi dei dati, intelligenza artificiale e gestione delle informazioni.",prospective student / orientamento,Query orientata a interessi professionali; minimizza keyword tecniche pur evocando data/AI/information management.
+131,,Mixed,,"Mi interessa capire come vengono prese decisioni automatiche su persone, dati e servizi digitali, anche dal punto di vista delle regole e della responsabilità.",prospective student / orientamento,"Utile per collegare informatica giuridica, AI, privacy, big data e governance senza usare solo nomi di corsi."
+132,,Mixed,,Sono indeciso tra imparare a costruire software e capire come funzionano i computer al loro interno: quali percorsi mi farebbero vedere entrambe le cose?,prospective student / orientamento,Near-miss tra programmazione/progettazione software e architettura/sistemi; adatta a prospective student.
+133,,Mixed,,"Mi piacerebbe creare applicazioni utili, ma anche capire come organizzarle bene quando diventano grandi e coinvolgono più persone.",prospective student / orientamento,"Query non tecnica che punta a programmazione, progettazione software, requisiti, versionamento e testing."
+134,,Mixed,,Mi incuriosisce sapere cosa succede quando milioni di utenti usano lo stesso servizio online nello stesso momento.,prospective student / orientamento,"Query in linguaggio naturale per cloud computing, scalabilità, sistemi distribuiti e architetture di servizio."
+135,,Mixed,,"Vorrei capire come proteggere informazioni, account e servizi digitali, ma non so se servono più basi di reti, programmazione o diritto.",prospective student / orientamento,"Query orientativa multi-area: cybersecurity tecnica, gestione delle informazioni, privacy e aspetti normativi."
+136,,Mixed,,"Mi piacciono matematica e modelli, ma vorrei vedere applicazioni concrete nel mondo digitale: quali corsi potrebbero collegare teoria e pratica?",prospective student / orientamento,"Collega matematica, metodi numerici, AI, segnali, algoritmi; formulazione ampia e non metadata-friendly."
+137,,Mixed,,Vorrei scegliere un percorso che mi permetta di capire sia gli algoritmi sia le conseguenze sociali dell'uso dei dati.,prospective student / orientamento,"Buona per raccomandare combinazioni tra informatica teorica/applicata, big data e informatica giuridica."
+138,,Mixed,,"Ho fatto un istituto tecnico e conosco un po' di programmazione, ma vorrei capire se approfondire sistemi, dati o intelligenza artificiale.",prospective student / orientamento,Profilo prospective student con background tecnico; utile per raccomandazioni differenziate per livello iniziale.
+139,,Mixed,,"Vengo da un liceo non informatico e mi interessa la tecnologia, ma temo di non avere le basi: quali argomenti incontrerei all'inizio?",prospective student / orientamento,Profilo con possibili lacune iniziali; testa capacità di suggerire corsi introduttivi e prerequisiti.
+140,,Mixed,,"Mi interessa capire come le aziende usano tecnologie digitali per cambiare processi, servizi e modelli di lavoro.",prospective student / orientamento,"Orientata a digital innovation, sistemi informativi, gestione, dati e trasformazione digitale."
+141,,Mixed,,"Vorrei un percorso che parta dalle basi della programmazione e arrivi a temi moderni come servizi online, dati e automazione intelligente.",prospective student / orientamento,Query di traiettoria formativa; utile per aggregare corsi introduttivi e avanzati.
+142,,Mixed,,"Mi interessa capire se l'informatica è più vicina al costruire strumenti, al ragionare su problemi astratti o al gestire informazioni complesse.",prospective student / orientamento,"Query altamente orientativa; mette in competizione progettazione software, informatica teorica e gestione dei dati."
+143,,Mixed,,Vorrei studiare modi per rappresentare concetti e collegamenti in una forma che un sistema possa interrogare.,parafrasi / terminologia alternativa,Parafrasi di knowledge graph/ontologie/RDF senza keyword dirette.
+144,,Mixed,,Mi interessa costruire sistemi che rispondano usando sia documenti sia conoscenza organizzata.,parafrasi / terminologia alternativa,Parafrasi di RAG + KG; poco metadata-friendly.
+145,,Mixed,,Cerco contenuti su come trovare regolarità utili dentro raccolte di dati molto grandi.,parafrasi / terminologia alternativa,Parafrasi di data mining/big data analytics.
+146,,Mixed,,Vorrei capire come distribuire un’applicazione su più macchine senza perdere affidabilità.,parafrasi / terminologia alternativa,Parafrasi di cloud/sistemi distribuiti.
+147,,Mixed,,Mi interessa imparare a evitare che un progetto software cresca in modo caotico.,parafrasi / terminologia alternativa,"Parafrasi di software engineering, requisiti, pattern, testing."
+148,,Mixed,,Vorrei capire come si stabilisce chi può accedere a certe informazioni e con quali garanzie.,parafrasi / terminologia alternativa,"Parafrasi di controllo accessi, sicurezza, privacy."
+149,,Mixed,,Mi interessa capire come le regole giuridiche limitano l’uso automatico dei dati.,parafrasi / terminologia alternativa,Parafrasi di sistemi giuridici per big data/AI governance.
+150,,Mixed,,Vorrei studiare come una macchina impara da esempi invece che da istruzioni esplicite.,parafrasi / terminologia alternativa,Parafrasi di machine learning.
+151,,Mixed,,Vorrei usare Java per costruire applicazioni con interfacce e accesso ai dati.,entity-aware / disambiguazione,"Entity-aware: Java come linguaggio, non altro significato."
+152,,Mixed,,Mi interessa Python come strumento per analizzare dati e costruire modelli.,entity-aware / disambiguazione,Entity-aware: disambiguazione tecnologia/linguaggio.
+153,,Mixed,,Vorrei capire a cosa serve Spark quando i dati non stanno più su una sola macchina.,entity-aware / disambiguazione,Entity-aware: Apache Spark; query contestualizzata.
+154,,Mixed,,Mi interessa Docker perché vorrei distribuire applicazioni in ambienti riproducibili.,entity-aware / disambiguazione,Entity-aware: containerizzazione.
+155,,Mixed,,Vorrei capire Kubernetes come strumento per coordinare servizi distribuiti.,entity-aware / disambiguazione,Entity-aware: orchestrazione; utile per linking.
+156,,Mixed,,Mi interessa Linux dal punto di vista di chi deve programmare vicino al sistema operativo.,entity-aware / disambiguazione,Entity-aware: Linux + programmazione di sistema.
+157,,Mixed,,"Cerco un corso che colleghi gestione della memoria, strutture dinamiche e scelta di algoritmi efficienti.",multi-concetto / copertura,Multi-concetto; testa copertura e distribuzione nel corso.
+158,,Mixed,,"Vorrei un percorso che unisca rappresentazione dei dati, interrogazione e uso dell’informazione nei sistemi applicativi.",multi-concetto / copertura,Multi-concetto senza keyword esplicite: DB + information management.
+159,,Mixed,,"Mi interessano modelli che apprendono dai dati, linguaggio naturale e sistemi che recuperano conoscenza da documenti.",multi-concetto / copertura,"Multi-concetto: AI/NLP/RAG/KG, formulazione non keyword-heavy."
+160,,Mixed,,"Cerco contenuti che colleghino servizi distribuiti, automazione del deployment e scalabilità.",multi-concetto / copertura,Multi-concetto: cloud/container/microservizi.
+161,,Mixed,,"Vorrei studiare protezione dei dati, identità digitale e regole sull’uso delle informazioni.",multi-concetto / copertura,Multi-concetto tecnico-giuridico.
+162,,Mixed,,Mi interessa trasformare dati grezzi in indicatori utili per decisioni organizzative.,multi-concetto / copertura,Multi-concetto: big data analytics + digital innovation.
+163,,Mixed,,"Cerco un corso che tratti requisiti, progettazione, verifica e manutenzione di sistemi software.",multi-concetto / copertura,Multi-concetto software engineering.
+164,,Mixed,,"Vorrei capire come segnali, rumore e trasmissione influenzano la qualità della comunicazione digitale.",multi-concetto / copertura,Multi-concetto segnali/comunicazioni.
+165,,Mixed,,Mi interessa passare dai componenti logici elementari fino al funzionamento complessivo di un elaboratore.,multi-concetto / copertura,Multi-concetto architettura/sistemi digitali.
+166,,Mixed,,"Vorrei collegare metodi matematici, approssimazioni numeriche e simulazioni al calcolatore.",multi-concetto / copertura,Multi-concetto metodi numerici/matematica applicata.
+167,,Mixed,,"Vorrei un corso che sviluppi gradualmente il tema dell’efficienza, partendo dal modo in cui si rappresentano i dati fino alla scelta degli algoritmi.",distribuzione nei contenuti,Testa distribuzione su più lezioni.
+168,,Mixed,,"Cerco un insegnamento che non si limiti a citare il cloud, ma spieghi anche come progettare e gestire servizi scalabili.",distribuzione nei contenuti,Testa copertura ampia; penalizza menzioni isolate.
+169,,Mixed,,"Vorrei un corso che affronti la sicurezza come processo continuo: prevenzione, autenticazione, protezione e responsabilità.",distribuzione nei contenuti,Distribuzione su più dimensioni tecnico-organizzative.
+170,,Mixed,,"Mi interessa un percorso che segua tutto il ciclo del software, dall’idea iniziale fino ai test e alle modifiche successive.",distribuzione nei contenuti,"Distribuzione: requisiti, design, implementazione, testing."
+171,,Mixed,,"Cerco un corso che tratti i dati lungo tutto il loro ciclo: raccolta, memorizzazione, elaborazione, analisi e uso decisionale.",distribuzione nei contenuti,Distribuzione: big data/information management.
+172,,Mixed,,"Vorrei lezioni che costruiscano il collegamento tra matematica, segnali e strumenti pratici di misura.",distribuzione nei contenuti,Distribuzione: segnali/elettronica/metodi matematici.
+173,,Mixed,,"Vorrei imparare a organizzare un progetto software grande, non soltanto a scrivere codice in un linguaggio.",near-miss / distinzione tra corsi simili,Near-miss: programmazione vs progettazione software.
+174,,Mixed,,"Mi interessa la memoria vista dal programma che la usa, non solo la memoria come componente hardware.",near-miss / distinzione tra corsi simili,Near-miss: programmazione di sistema vs architettura.
+175,,Mixed,,"Cerco un corso sui dati per prendere decisioni, non solo per conservarli in tabelle.",near-miss / distinzione tra corsi simili,Near-miss: basi di dati vs data analytics.
+176,,Mixed,,"Vorrei capire la protezione dei dati anche dal punto di vista delle responsabilità e delle norme, non solo degli attacchi tecnici.",near-miss / distinzione tra corsi simili,Near-miss: cybersecurity vs informatica giuridica.
+177,,Mixed,,"Mi interessa usare infrastrutture distribuite per applicazioni reali, non solo studiare modelli astratti di rete.",near-miss / distinzione tra corsi simili,Near-miss: cloud computing vs reti/sistemi distribuiti teorici.
+178,,Mixed,,"Vorrei capire quando un problema è difficile in senso teorico, non soltanto quale algoritmo pratico si usa.",near-miss / distinzione tra corsi simili,Near-miss: algoritmi applicati vs informatica teorica.
+179,,Mixed,,"Mi interessa l’impatto giuridico dei grandi archivi di dati, non soltanto le tecniche per analizzarli.",near-miss / distinzione tra corsi simili,Near-miss: big data analytics vs sistemi giuridici per big data.
+180,,Mixed,,"Vorrei studiare i segnali dal punto di vista matematico, non principalmente dagli strumenti di laboratorio.",near-miss / distinzione tra corsi simili,Near-miss: teoria dei segnali/metodi matematici vs elettronica.
+181,,Mixed,,"Mi interessa progettare servizi online affidabili, non solo conoscere un linguaggio di programmazione.",near-miss / distinzione tra corsi simili,Near-miss: programmazione vs cloud/progettazione architetturale.
+182,,Mixed,,Vorrei capire se un percorso sui dati è più adatto a chi ama matematica o a chi preferisce sviluppo software.,near-miss / distinzione tra corsi simili,Near-miss e confronto fra profili/interessi.
+183,,Mixed,,Sono al primo anno e vorrei avvicinarmi all’intelligenza artificiale senza saltare le basi: cosa potrei seguire?,profilo utente / KG-dependent,Profilo: triennale iniziale; testa prerequisiti e progressione.
+184,,Mixed,,"Ho un profilo orientato ad AI e dati: vorrei un corso che colleghi modelli, grandi dataset e conoscenza strutturata.",profilo utente / KG-dependent,Profilo magistrale AI/data science.
+185,,Mixed,,"Ho un profilo orientato a sistemi: vorrei approfondire infrastrutture, cloud e aspetti di affidabilità.",profilo utente / KG-dependent,Profilo magistrale sistemi/cloud.
+186,,Mixed,,"Mi interessa diritto e tecnologia: vorrei un percorso che tratti dati, responsabilità e innovazione digitale.",profilo utente / KG-dependent,Profilo interdisciplinare; valorizza KG.

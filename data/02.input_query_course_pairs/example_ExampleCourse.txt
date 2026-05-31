@@ -1,0 +1,15 @@
+# Query-Course Pair Example
+
+This is a synthetic facsimile provided only to document the required input format.
+The real query-course files are not included in this public repository because they may contain university intellectual property.
+They can be provided only under the appropriate authorization or data-sharing agreement.
+
+# Domanda:
+id_domanda: example
+##  testo domanda:
+I am looking for a course that introduces the foundations of computer networks, including layered architectures, routing, switching, network security, and hands-on configuration exercises with simulators or lab equipment.
+
+# Corso
+id_corso: ExampleCourse
+## riassunto corso
+This synthetic course summary describes a fictional course on computer networking. The course introduces network architectures, communication protocols, addressing, routing, switching, and basic security principles. It combines theoretical lectures with practical exercises using simulated network environments. Students learn how to configure simple network topologies, analyze traffic behavior, and understand common design trade-offs in modern communication systems.
